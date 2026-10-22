@@ -1,126 +1,93 @@
-<!-- Bannière professionnelle -->
-
 <p align="center">
-  <img
-    src="./assets/MohamedYoussef-finance-banner.svg"
-    width="100%"
-    alt="Mohamed Youssef — Élève ingénieur en Génie Financier"
-  />
-</p>
-<!-- ===================================================== -->
-<!-- PRÉSENTATION ANIMÉE                                    -->
-<!-- ===================================================== -->
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=22&duration=3200&pause=1000&color=146C94&center=true&vCenter=true&multiline=false&repeat=true&random=false&width=950&height=55&lines=Mod%C3%A9lisation+quantitative+et+finance+d%27entreprise;Actuariat+et+gestion+des+risques+financiers;Optimisation+multi-objectif+et+aide+%C3%A0+la+d%C3%A9cision;Data+Science+appliqu%C3%A9e+%C3%A0+la+finance"
-      alt="Domaines de spécialisation de Mohamed Youssef"
-    />
-  </a>
+  <img src="./assets/MohamedYoussef-finance-banner.svg" width="100%" alt="Mohamed Youssef Benchrif — Ingénierie Financière" />
 </p>
 
-<!-- ===================================================== -->
-<!-- LIENS PROFESSIONNELS                                   -->
-<!-- ===================================================== -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=20&duration=3200&pause=1000&color=146C94&center=true&vCenter=true&width=900&height=50&lines=Optimisation+multi-objectif+%26+aide+%C3%A0+la+d%C3%A9cision;Actuariat+%26+gestion+des+risques+financiers;Finance+quantitative+en+Python+%26+R" alt="Domaines : optimisation, actuariat, finance quantitative" />
+</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohamed-youssef-915796250/">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-Connexion-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="Profil LinkedIn de Mohamed Youssef"
-    />
-  </a>
-
-  <a href="mailto:yussefnegotiumx@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Contacter Mohamed Youssef par e-mail"
-    />
-  </a>
-
-  <a href="https://github.com/yussefnegotiumx-stack">
-    <img
-      src="https://img.shields.io/badge/GitHub-Profil-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="Profil GitHub de Mohamed Youssef"
-    />
-  </a>
+  <a href="https://www.linkedin.com/in/mohamed-youssef-915796250/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:yussefnegotiumx@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Tanger%2C%20Maroc-0B1F3A?style=flat-square" alt="Tanger, Maroc" />
+  <img src="https://img.shields.io/badge/Ouvert%20aux%20opportunit%C3%A9s-C9A45C?style=flat-square" alt="Ouvert aux opportunités" />
 </p>
 
 ---
 
-## 👨‍💼 À propos de moi
+### 👋 Bonjour, je suis Mohamed Youssef
 
-Je suis **élève ingénieur en Génie Financier à l’EMSI**, spécialisé dans la **modélisation quantitative**, l’**actuariat**, la **finance d’entreprise** et l’**analyse des risques financiers**.
+Élève ingénieur en **5ᵉ année d'Ingénierie Financière à l'EMSI Tanger** (spécialisation **Actuariat & Finance**).
+Je construis des outils qui transforment des données financières en **décisions chiffrées, traçables et défendables** — à la croisée de la recherche opérationnelle, de la finance d'entreprise et de la data science.
 
-Porté par une solide approche quantitative et une vision stratégique de la finance d’entreprise, je m’intéresse à la conception de solutions capables de transformer les données financières en recommandations fiables, interprétables et directement exploitables par les décideurs.
-
-Mon profil associe :
-
-- la rigueur analytique ;
-- les méthodes quantitatives ;
-- la modélisation mathématique ;
-- l’optimisation ;
-- la data science ;
-- l’analyse financière ;
-- le contrôle de gestion ;
-- la gestion des risques ;
-- l’aide à la décision.
-
-Mon objectif est de développer des outils permettant d’accompagner les organisations dans :
-
-- l’évaluation de la performance ;
-- l’optimisation de l’allocation des ressources ;
-- la maîtrise des risques financiers ;
-- le pilotage de la rentabilité ;
-- l’amélioration de la qualité des décisions budgétaires.
+- 🎯 **Focus actuel** : optimisation de portefeuille de projets sous contrainte budgétaire
+- 📐 **Domaines** : recherche opérationnelle · actuariat · risque (VaR / CVaR) · statistique bayésienne
+- 🛠️ **Approche** : code propre (Clean Architecture, SOLID), résultats interprétables pour les décideurs
 
 ---
 
-## 🚀 Projet actuel
+### 🚀 Projet phare — Outil d'aide à la décision budgétaire
 
-### Outil d’aide à la décision budgétaire
+> *Optimisation multi-objectif et analyse des préférences par utilité additive pour le pilotage de la marge.*
 
-Je travaille actuellement sur le projet suivant :
+Application Python qui sélectionne et priorise un portefeuille de projets en arbitrant **coût, marge, risque, charge et priorité stratégique**.
 
-> **Conception d’un outil d’aide à la décision budgétaire : optimisation multi-objectif et analyse des préférences par utilité additive pour le pilotage de la marge.**
+| Brique | Détail |
+|---|---|
+| **Optimiseurs** | Sac à dos binaire (DP), MILP **OR-Tools**, glouton, lexicographique, utilité additive, front de **Pareto** (ε-contrainte), **Monte Carlo** |
+| **Architecture** | Clean Architecture (Controller → Service → Repository → Optimizer), registre *Strategy*, principes SOLID |
+| **Interfaces** | Tableau de bord **Streamlit** + visualisations **Plotly** (Pareto 3D), CLI |
+| **Analyse** | Normalisation des critères, analyse de sensibilité, recommandations automatiques |
 
-Ce projet consiste à concevoir une application intelligente permettant de sélectionner, comparer et prioriser un portefeuille de projets en tenant compte simultanément de plusieurs critères financiers, opérationnels et stratégiques.
+---
 
-### Critères étudiés
+### 📂 Projets & travaux
 
-- budget disponible ;
-- coût des projets ;
-- marge attendue ;
-- niveau de risque ;
-- charge de travail ;
-- priorité stratégique ;
-- rentabilité ;
-- préférences du décideur.
+| Projet | Description | Stack |
+|---|---|---|
+| [**Rproject**](https://github.com/yussefnegotiumx-stack/Rproject) | Statistique bayésienne : Beta-Binomial, Metropolis-Hastings, Gibbs | R |
 
-### Objectifs du projet
+---
 
-- Optimiser l’allocation du budget disponible.
-- Maximiser la marge globale du portefeuille.
-- Limiter l’exposition aux risques.
-- Comparer différentes stratégies de sélection.
-- Intégrer les préférences du décideur.
-- Identifier les meilleurs compromis entre coût, risque et rentabilité.
-- Fournir des résultats transparents et interprétables.
-- Générer automatiquement des recommandations pour le pilotage financier.
+### 🧰 Stack technique
 
-### Méthodes mobilisées
+**Langages**
+<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R" />
+<img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity" />
+
+**Optimisation & finance quantitative**
+<br/>
+<img src="https://img.shields.io/badge/OR--Tools-4285F4?style=flat-square&logo=google&logoColor=white" alt="OR-Tools" />
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+<img src="https://img.shields.io/badge/QuantLib-0B1F3A?style=flat-square" alt="QuantLib" />
+<img src="https://img.shields.io/badge/PyPortfolioOpt-0B1F3A?style=flat-square" alt="PyPortfolioOpt" />
+
+**Visualisation & outils**
+<br/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+
+---
+
+### 📊 Méthodes maîtrisées
 
 ```text
-Optimisation multi-objectif
-│
-├── Modélisation du sac à dos binaire
-├── Optimisation exacte avec OR-Tools
-├── Algorithme glouton
-├── Normalisation des critères
-├── Fonction d’utilité additive
-├── Priorités lexicographiques
-├── Analyse du front de Pareto
-├── Analyse de sensibilité
-└── Simulation Monte Carlo
+Recherche opérationnelle   →  Sac à dos, MILP, programmation dynamique, Pareto, lexicographique
+Décision                   →  Utilité additive, théorie des jeux, analyse de sensibilité
+Risque & actuariat         →  VaR / CVaR, simulation Monte Carlo, modèles bayésiens (MCMC)
+Finance d'entreprise       →  VAN, EVM, pilotage de la marge, contrôle de gestion
 ```
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yussefnegotiumx-stack&layout=compact&hide_border=true&title_color=0B1F3A&text_color=333333&bg_color=00000000" height="150" alt="Langages les plus utilisés" />
+</p>
+
+<p align="center"><sub>📬 Ouvert aux stages, collaborations et échanges autour de la finance quantitative et de l'aide à la décision.</sub></p>
