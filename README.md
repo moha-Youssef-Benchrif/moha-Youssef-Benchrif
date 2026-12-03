@@ -89,8 +89,4 @@ Application Python qui sélectionne et priorise un portefeuille de projets en ar
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yussefnegotiumx-stack&layout=compact&hide_border=true&title_color=0B1F3A&text_color=333333&bg_color=00000000" height="150" alt="Langages les plus utilisés" />
-</p>
-
 <p align="center"><sub>📬 Ouvert aux stages, collaborations et échanges autour de l'analyse de données et de l'aide à la décision.</sub></p>
