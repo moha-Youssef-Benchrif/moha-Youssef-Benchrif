@@ -104,10 +104,19 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://github-readme-stats-fast.vercel.app/api?username=yussefnegotiumx-stack&show_icons=true&hide_rank=true&border_color=DDDDD6&bg_color=F9F9F6&title_color=111111&text_color=333333&icon_color=111111" height="165" alt="Statistiques GitHub" />
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=yussefnegotiumx-stack&layout=compact&border_color=DDDDD6&bg_color=F9F9F6&title_color=111111&text_color=333333" height="165" alt="Langages les plus utilisés" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=yussefnegotiumx-stack&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=F9F9F6&text_color=C9C9C2&icon_color=F9F9F6" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=yussefnegotiumx-stack&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=111111&text_color=333333&icon_color=111111" height="165" alt="Statistiques GitHub" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=yussefnegotiumx-stack&layout=compact&hide_border=true&bg_color=00000000&title_color=F9F9F6&text_color=C9C9C2" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=yussefnegotiumx-stack&layout=compact&hide_border=true&bg_color=00000000&title_color=111111&text_color=333333" height="165" alt="Langages les plus utilisés" />
+</picture>
 
-<img src="https://streak-stats.demolab.com/?user=yussefnegotiumx-stack&background=F9F9F6&border=DDDDD6&ring=111111&fire=111111&currStreakNum=111111&sideNums=111111&currStreakLabel=111111&sideLabels=555555&dates=777777" alt="Série de contributions" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=yussefnegotiumx-stack&background=00000000&hide_border=true&ring=F9F9F6&fire=F9F9F6&currStreakNum=F9F9F6&sideNums=F9F9F6&currStreakLabel=F9F9F6&sideLabels=C9C9C2&dates=9A9A94" />
+  <img src="https://streak-stats.demolab.com/?user=yussefnegotiumx-stack&background=00000000&hide_border=true&ring=111111&fire=111111&currStreakNum=111111&sideNums=111111&currStreakLabel=111111&sideLabels=555555&dates=777777" alt="Série de contributions" />
+</picture>
 
 </div>
 
