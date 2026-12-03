@@ -4,10 +4,10 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/mohamed-youssef-915796250/"><img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=F9F9F6" alt="LinkedIn" /></a>
-<a href="mailto:yussefnegotiumx@gmail.com"><img src="https://img.shields.io/badge/EMAIL-222222?style=for-the-badge&logo=gmail&logoColor=F9F9F6" alt="Email" /></a>
-<img src="https://img.shields.io/badge/TANGER%2C%20MAROC-333333?style=for-the-badge" alt="Tanger, Maroc" />
-<img src="https://img.shields.io/badge/OUVERT%20AUX%20OPPORTUNIT%C3%89S-555555?style=for-the-badge" alt="Ouvert aux opportunités" />
+<a href="https://www.linkedin.com/in/mohamed-youssef-915796250/"><img src="https://img.shields.io/badge/LINKEDIN-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=C9A45C" alt="LinkedIn" /></a>
+<a href="mailto:yussefnegotiumx@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B1F3A?style=for-the-badge&logo=gmail&logoColor=C9A45C" alt="Email" /></a>
+<img src="https://img.shields.io/badge/TANGER%2C%20MAROC-12304F?style=for-the-badge" alt="Tanger, Maroc" />
+<img src="https://img.shields.io/badge/OUVERT%20AUX%20OPPORTUNIT%C3%89S-C9A45C?style=for-the-badge" alt="Ouvert aux opportunités" />
 
 </div>
 
@@ -63,28 +63,28 @@ flowchart LR
 
 **Données & langages**
 <br/>
-<img src="https://img.shields.io/badge/SQL-111111?style=for-the-badge&logo=postgresql&logoColor=F9F9F6" alt="SQL" />
-<img src="https://img.shields.io/badge/PYTHON-111111?style=for-the-badge&logo=python&logoColor=F9F9F6" alt="Python" />
-<img src="https://img.shields.io/badge/R-111111?style=for-the-badge&logo=r&logoColor=F9F9F6" alt="R" />
-<img src="https://img.shields.io/badge/PANDAS-111111?style=for-the-badge&logo=pandas&logoColor=F9F9F6" alt="pandas" />
-<img src="https://img.shields.io/badge/NUMPY-111111?style=for-the-badge&logo=numpy&logoColor=F9F9F6" alt="NumPy" />
-<img src="https://img.shields.io/badge/SCIKIT--LEARN-111111?style=for-the-badge&logo=scikitlearn&logoColor=F9F9F6" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/SQL-0B1F3A?style=for-the-badge&logo=postgresql&logoColor=C9A45C" alt="SQL" />
+<img src="https://img.shields.io/badge/PYTHON-0B1F3A?style=for-the-badge&logo=python&logoColor=C9A45C" alt="Python" />
+<img src="https://img.shields.io/badge/R-0B1F3A?style=for-the-badge&logo=r&logoColor=C9A45C" alt="R" />
+<img src="https://img.shields.io/badge/PANDAS-0B1F3A?style=for-the-badge&logo=pandas&logoColor=C9A45C" alt="pandas" />
+<img src="https://img.shields.io/badge/NUMPY-0B1F3A?style=for-the-badge&logo=numpy&logoColor=C9A45C" alt="NumPy" />
+<img src="https://img.shields.io/badge/SCIKIT--LEARN-0B1F3A?style=for-the-badge&logo=scikitlearn&logoColor=C9A45C" alt="scikit-learn" />
 
 **Visualisation & BI**
 <br/>
-<img src="https://img.shields.io/badge/POWER%20BI-333333?style=for-the-badge&logo=powerbi&logoColor=F9F9F6" alt="Power BI" />
-<img src="https://img.shields.io/badge/TABLEAU-333333?style=for-the-badge&logo=tableau&logoColor=F9F9F6" alt="Tableau" />
-<img src="https://img.shields.io/badge/DAX-333333?style=for-the-badge" alt="DAX" />
-<img src="https://img.shields.io/badge/EXCEL-333333?style=for-the-badge&logo=microsoftexcel&logoColor=F9F9F6" alt="Excel" />
-<img src="https://img.shields.io/badge/PLOTLY-333333?style=for-the-badge&logo=plotly&logoColor=F9F9F6" alt="Plotly" />
-<img src="https://img.shields.io/badge/MATPLOTLIB-333333?style=for-the-badge" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/STREAMLIT-333333?style=for-the-badge&logo=streamlit&logoColor=F9F9F6" alt="Streamlit" />
+<img src="https://img.shields.io/badge/POWER%20BI-12304F?style=for-the-badge&logo=powerbi&logoColor=C9A45C" alt="Power BI" />
+<img src="https://img.shields.io/badge/TABLEAU-12304F?style=for-the-badge&logo=tableau&logoColor=C9A45C" alt="Tableau" />
+<img src="https://img.shields.io/badge/DAX-12304F?style=for-the-badge" alt="DAX" />
+<img src="https://img.shields.io/badge/EXCEL-12304F?style=for-the-badge&logo=microsoftexcel&logoColor=C9A45C" alt="Excel" />
+<img src="https://img.shields.io/badge/PLOTLY-12304F?style=for-the-badge&logo=plotly&logoColor=C9A45C" alt="Plotly" />
+<img src="https://img.shields.io/badge/MATPLOTLIB-12304F?style=for-the-badge" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/STREAMLIT-12304F?style=for-the-badge&logo=streamlit&logoColor=C9A45C" alt="Streamlit" />
 
 **Outils**
 <br/>
-<img src="https://img.shields.io/badge/GIT-555555?style=for-the-badge&logo=git&logoColor=F9F9F6" alt="Git" />
-<img src="https://img.shields.io/badge/GITHUB-555555?style=for-the-badge&logo=github&logoColor=F9F9F6" alt="GitHub" />
-<img src="https://img.shields.io/badge/POWER%20QUERY-555555?style=for-the-badge" alt="Power Query" />
+<img src="https://img.shields.io/badge/GIT-1B3F63?style=for-the-badge&logo=git&logoColor=C9A45C" alt="Git" />
+<img src="https://img.shields.io/badge/GITHUB-1B3F63?style=for-the-badge&logo=github&logoColor=C9A45C" alt="GitHub" />
+<img src="https://img.shields.io/badge/POWER%20QUERY-1B3F63?style=for-the-badge" alt="Power Query" />
 
 ---
 
@@ -124,7 +124,7 @@ flowchart LR
 
 Stage, collaboration open source ou mission d'analyse de données : si vous avez un jeu de données et une décision à éclairer, écrivez-moi.
 
-<a href="mailto:yussefnegotiumx@gmail.com"><img src="https://img.shields.io/badge/%C3%89CRIRE%20UN%20MESSAGE-111111?style=for-the-badge&logo=gmail&logoColor=F9F9F6" alt="Écrire un message" /></a>
-<a href="https://www.linkedin.com/in/mohamed-youssef-915796250/"><img src="https://img.shields.io/badge/SE%20CONNECTER-333333?style=for-the-badge&logo=linkedin&logoColor=F9F9F6" alt="Se connecter sur LinkedIn" /></a>
+<a href="mailto:yussefnegotiumx@gmail.com"><img src="https://img.shields.io/badge/%C3%89CRIRE%20UN%20MESSAGE-0B1F3A?style=for-the-badge&logo=gmail&logoColor=C9A45C" alt="Écrire un message" /></a>
+<a href="https://www.linkedin.com/in/mohamed-youssef-915796250/"><img src="https://img.shields.io/badge/SE%20CONNECTER-12304F?style=for-the-badge&logo=linkedin&logoColor=C9A45C" alt="Se connecter sur LinkedIn" /></a>
 
 </div>
