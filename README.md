@@ -36,23 +36,24 @@ Ma méthode : des données propres, des indicateurs clairs, des résultats que l
     "primaryColor": "#F9F9F6",
     "primaryBorderColor": "#111111",
     "primaryTextColor": "#111111",
-    "lineColor": "#111111",
+    "lineColor": "#8C8C86",
+    "edgeLabelBackground": "#F9F9F6",
     "secondaryColor": "#EDEDE8",
     "tertiaryColor": "#F9F9F6",
     "fontFamily": "Inter, Segoe UI, Arial, sans-serif",
     "fontSize": "14px"
   },
-  "flowchart": { "curve": "basis", "htmlLabels": true, "padding": 14 }
+  "flowchart": { "curve": "linear", "htmlLabels": true, "padding": 8, "nodeSpacing": 24, "rankSpacing": 28 }
 }}%%
 flowchart LR
-    A["<b>1 · Besoin &amp; données</b><br/>cadrage, sources, KPI"]
-    B["<b>2 · Préparation</b><br/>nettoyage, ETL"]
-    C["<b>3 · Analyse</b><br/>statistiques, modélisation"]
-    D["<b>4 · Visualisation</b><br/>tableaux de bord, reporting"]
-    E["<b>5 · Livraison &amp; suivi</b><br/>décision, mesure des KPI"]
+    A["<b>1 · Besoin</b><br/>cadrage, KPI"]
+    B["<b>2 · Données</b><br/>nettoyage, ETL"]
+    C["<b>3 · Analyse</b><br/>stats, modèles"]
+    D["<b>4 · Visuel</b><br/>dashboards"]
+    E["<b>5 · Décision</b><br/>suivi des KPI"]
 
     A --> B --> C --> D --> E
-    E -. "retour d'expérience" .-> A
+    E -.-> A
 
     classDef step fill:#F9F9F6,stroke:#111111,stroke-width:2px,color:#111111;
     classDef last fill:#111111,stroke:#111111,stroke-width:2px,color:#F9F9F6;
