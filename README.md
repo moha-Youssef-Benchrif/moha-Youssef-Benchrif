@@ -80,12 +80,12 @@ Application Python qui sélectionne et priorise un portefeuille de projets en ar
 
 ### 📊 Ce que je fais
 
-```text
-Analyse de données         →  Nettoyage & préparation (Data Cleaning, ETL), analyse statistique
-Data Visualization         →  Tableaux de bord, reporting, suivi des KPI
-Aide à la décision         →  Optimisation multi-objectif, analyse de sensibilité
-Finance d'entreprise       →  VAN, pilotage de la marge, contrôle de gestion
-```
+| Axe | Ce que je fais |
+|---|---|
+| 📈 **Analyse de données** | Nettoyage & préparation (Data Cleaning, ETL), analyse statistique |
+| 📊 **Data Visualization** | Tableaux de bord, reporting, suivi des KPI |
+| 🧭 **Aide à la décision** | Optimisation multi-objectif, analyse de sensibilité |
+| 💼 **Finance d'entreprise** | VAN, pilotage de la marge, contrôle de gestion |
 
 ---
 
