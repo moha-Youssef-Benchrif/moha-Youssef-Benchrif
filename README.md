@@ -92,6 +92,7 @@ flowchart LR
 
 | Projet | Rôle / Enfoque | Stack clé | Impact | Dépôt |
 |---|---|---|---|---|
+| **Outil d'aide à la décision budgétaire** | Sélection optimale d'un portefeuille de projets sous contrainte budgétaire | Python · Streamlit · Plotly | Arbitrage entre marge, risque et coût : sac à dos exact, front de Pareto, simulation Monte Carlo | Dépôt privé |
 | **PayMaroc · Risk Cockpit** | Analyse des risques d'une fintech en site interactif (cas fictif) | HTML · CSS · JS · SVG, Python | Un raisonnement que l'on peut manipuler, vérifier et défendre, sans dépendance à l'exécution | [Démo](https://yussefnegotiumx-stack.github.io/PAYMAROC/) · [Dépôt](https://github.com/yussefnegotiumx-stack/PAYMAROC) |
 | **Assurance Vie Maroc · Cockpit de décision** | Diagnostic sectoriel transformé en application web : indicateurs, benchmark, simulation Monte-Carlo | HTML · CSS · JS · Chart.js | Un diaporama de 10 slides devenu un outil explorable, avec hypothèses testables | [Démo](https://yussefnegotiumx-stack.github.io/site-assurance-vie-interactif/) · [Dépôt](https://github.com/yussefnegotiumx-stack/site-assurance-vie-interactif) |
 | **Rproject** | Statistique bayésienne appliquée | R | Comparaison de trois méthodes d'inférence : Beta-Binomial, Metropolis-Hastings, Gibbs | [Voir le dépôt](https://github.com/yussefnegotiumx-stack/Rproject) |
