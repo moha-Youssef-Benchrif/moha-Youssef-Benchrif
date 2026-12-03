@@ -1,12 +1,8 @@
+<p align="center">
+  <img src="./assets/MohamedYoussef-finance-banner.svg" width="100%" alt="Mohamed Youssef Benchrif — Ingénierie Financière, Data & Décision" />
+</p>
+
 <div align="center">
-
-<sub><code>INGÉNIERIE FINANCIÈRE &nbsp;·&nbsp; DATA &nbsp;·&nbsp; DÉCISION</code></sub>
-
-# Mohamed Youssef Benchrif
-
-**Je transforme des données financières en décisions chiffrées, traçables et défendables.**
-
-<br/>
 
 <a href="https://www.linkedin.com/in/mohamed-youssef-915796250/"><img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=F9F9F6" alt="LinkedIn" /></a>
 <a href="mailto:yussefnegotiumx@gmail.com"><img src="https://img.shields.io/badge/EMAIL-222222?style=for-the-badge&logo=gmail&logoColor=F9F9F6" alt="Email" /></a>
