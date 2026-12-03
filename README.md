@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/MohamedYoussef-finance-banner.svg" width="100%" alt="Mohamed Youssef Benchrif — Ingénierie Financière" />
+  <img src="./assets/MohamedYoussef-finance-banner.svg" width="100%" alt="Mohamed Youssef Benchrif — Ingénierie Financière, Data & Décision" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=20&duration=3200&pause=1000&color=146C94&center=true&vCenter=true&width=900&height=50&lines=Optimisation+multi-objectif+%26+aide+%C3%A0+la+d%C3%A9cision;Actuariat+%26+gestion+des+risques+financiers;Finance+quantitative+en+Python+%26+R" alt="Domaines : optimisation, actuariat, finance quantitative" />
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=20&duration=3200&pause=1000&color=146C94&center=true&vCenter=true&width=900&height=50&lines=Analyse+de+donn%C3%A9es+%26+aide+%C3%A0+la+d%C3%A9cision;Data+Visualization+%26+tableaux+de+bord;Reporting%2C+KPI+%26+finance+d%27entreprise" alt="Domaines : analyse de données, data visualization, reporting" />
 </p>
 
 <p align="center">
@@ -17,26 +17,26 @@
 
 ### 👋 Bonjour, je suis Mohamed Youssef
 
-Élève ingénieur en **5ᵉ année d'Ingénierie Financière à l'EMSI Tanger** (spécialisation **Actuariat & Finance**).
-Je construis des outils qui transforment des données financières en **décisions chiffrées, traçables et défendables** — à la croisée de la recherche opérationnelle, de la finance d'entreprise et de la data science.
+Élève ingénieur en **5ᵉ année d'Ingénierie Financière à l'EMSI Tanger**.
+Je construis des outils qui transforment des données financières en **décisions chiffrées, traçables et défendables** — à la croisée de la finance d'entreprise, de l'analyse de données et de l'aide à la décision.
 
-- 🎯 **Focus actuel** : optimisation de portefeuille de projets sous contrainte budgétaire
-- 📐 **Domaines** : recherche opérationnelle · actuariat · risque (VaR / CVaR) · statistique bayésienne
-- 🛠️ **Approche** : code propre (Clean Architecture, SOLID), résultats interprétables pour les décideurs
+- 🎯 **Focus actuel** : analyse de données, tableaux de bord et pilotage par les KPI
+- 📐 **Domaines** : analyse de données · data visualization · reporting · finance d'entreprise
+- 🛠️ **Approche** : code propre, données nettoyées et résultats interprétables pour les décideurs
 
 ---
 
 ### 🚀 Projet phare — Outil d'aide à la décision budgétaire
 
-> *Optimisation multi-objectif et analyse des préférences par utilité additive pour le pilotage de la marge.*
+> *Optimisation multi-objectif et analyse des préférences pour le pilotage de la marge.*
 
 Application Python qui sélectionne et priorise un portefeuille de projets en arbitrant **coût, marge, risque, charge et priorité stratégique**.
 
 | Brique | Détail |
 |---|---|
-| **Optimiseurs** | Sac à dos binaire (DP), MILP **OR-Tools**, glouton, lexicographique, utilité additive, front de **Pareto** (ε-contrainte), **Monte Carlo** |
-| **Architecture** | Clean Architecture (Controller → Service → Repository → Optimizer), registre *Strategy*, principes SOLID |
-| **Interfaces** | Tableau de bord **Streamlit** + visualisations **Plotly** (Pareto 3D), CLI |
+| **Optimisation** | Sélection de projets sous contrainte budgétaire, front de **Pareto**, simulation **Monte Carlo** |
+| **Architecture** | Clean Architecture (Controller → Service → Repository → Optimizer), principes SOLID |
+| **Interfaces** | Tableau de bord **Streamlit** + visualisations **Plotly**, CLI |
 | **Analyse** | Normalisation des critères, analyse de sensibilité, recommandations automatiques |
 
 ---
@@ -49,39 +49,40 @@ Application Python qui sélectionne et priorise un portefeuille de projets en ar
 
 ---
 
-### 🧰 Stack technique
+### 🧰 Compétences
 
-**Langages**
+**Essentiel**
 <br/>
+<img src="https://img.shields.io/badge/SQL-0B1F3A?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R" />
-<img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity" />
-
-**Optimisation & finance quantitative**
-<br/>
-<img src="https://img.shields.io/badge/OR--Tools-4285F4?style=flat-square&logo=google&logoColor=white" alt="OR-Tools" />
-<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
 <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
-<img src="https://img.shields.io/badge/QuantLib-0B1F3A?style=flat-square" alt="QuantLib" />
-<img src="https://img.shields.io/badge/PyPortfolioOpt-0B1F3A?style=flat-square" alt="PyPortfolioOpt" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
 
-**Visualisation & outils**
+**Techniques**
 <br/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
+<img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="DAX" />
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/Bases%20relationnelles-0B1F3A?style=flat-square" alt="Bases de données relationnelles" />
+
+**Un plus**
+<br/>
+<img src="https://img.shields.io/badge/Power%20Query-217346?style=flat-square" alt="Power Query" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
 
 ---
 
-### 📊 Méthodes maîtrisées
+### 📊 Ce que je fais
 
 ```text
-Recherche opérationnelle   →  Sac à dos, MILP, programmation dynamique, Pareto, lexicographique
-Décision                   →  Utilité additive, théorie des jeux, analyse de sensibilité
-Risque & actuariat         →  VaR / CVaR, simulation Monte Carlo, modèles bayésiens (MCMC)
-Finance d'entreprise       →  VAN, EVM, pilotage de la marge, contrôle de gestion
+Analyse de données         →  Nettoyage & préparation (Data Cleaning, ETL), analyse statistique
+Data Visualization         →  Tableaux de bord, reporting, suivi des KPI
+Aide à la décision         →  Optimisation multi-objectif, analyse de sensibilité
+Finance d'entreprise       →  VAN, pilotage de la marge, contrôle de gestion
 ```
 
 ---
@@ -90,4 +91,4 @@ Finance d'entreprise       →  VAN, EVM, pilotage de la marge, contrôle de ges
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yussefnegotiumx-stack&layout=compact&hide_border=true&title_color=0B1F3A&text_color=333333&bg_color=00000000" height="150" alt="Langages les plus utilisés" />
 </p>
 
-<p align="center"><sub>📬 Ouvert aux stages, collaborations et échanges autour de la finance quantitative et de l'aide à la décision.</sub></p>
+<p align="center"><sub>📬 Ouvert aux stages, collaborations et échanges autour de l'analyse de données et de l'aide à la décision.</sub></p>
