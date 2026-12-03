@@ -1,77 +1,124 @@
-<p align="center">
-  <img src="./assets/MohamedYoussef-finance-banner.svg" width="100%" alt="Mohamed Youssef Benchrif — Ingénierie Financière, Data & Décision" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=20&duration=3200&pause=1000&color=146C94&center=true&vCenter=true&width=900&height=50&lines=Analyse+de+donn%C3%A9es+%26+aide+%C3%A0+la+d%C3%A9cision;Data+Visualization+%26+tableaux+de+bord;Reporting%2C+KPI+%26+finance+d%27entreprise" alt="Domaines : analyse de données, data visualization, reporting" />
-</p>
+<sub><code>INGÉNIERIE FINANCIÈRE &nbsp;·&nbsp; DATA &nbsp;·&nbsp; DÉCISION</code></sub>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohamed-youssef-915796250/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:yussefnegotiumx@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Tanger%2C%20Maroc-0B1F3A?style=flat-square" alt="Tanger, Maroc" />
-  <img src="https://img.shields.io/badge/Ouvert%20aux%20opportunit%C3%A9s-C9A45C?style=flat-square" alt="Ouvert aux opportunités" />
-</p>
+# Mohamed Youssef Benchrif
 
----
+**Je transforme des données financières en décisions chiffrées, traçables et défendables.**
 
-### 👋 Bonjour, je suis Mohamed Youssef
-
-Élève ingénieur en **5ᵉ année d'Ingénierie Financière à l'EMSI Tanger**.
-Je construis des outils qui transforment des données financières en **décisions chiffrées, traçables et défendables** — à la croisée de la finance d'entreprise, de l'analyse de données et de l'aide à la décision.
-
-- 🎯 **Focus actuel** : analyse de données, tableaux de bord et pilotage par les KPI
-- 📐 **Domaines** : analyse de données · data visualization · reporting · finance d'entreprise
-- 🛠️ **Approche** : code propre, données nettoyées et résultats interprétables pour les décideurs
-
----
-
-### 📂 Projets & travaux
-
-| Projet | Description | Stack |
-|---|---|---|
-| [**Rproject**](https://github.com/yussefnegotiumx-stack/Rproject) | Statistique bayésienne : Beta-Binomial, Metropolis-Hastings, Gibbs | R |
-
----
-
-### 🧰 Compétences
-
-**Essentiel**
 <br/>
-<img src="https://img.shields.io/badge/SQL-0B1F3A?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
 
-**Techniques**
-<br/>
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
-<img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="DAX" />
-<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/Bases%20relationnelles-0B1F3A?style=flat-square" alt="Bases de données relationnelles" />
+<a href="https://www.linkedin.com/in/mohamed-youssef-915796250/"><img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=F9F9F6" alt="LinkedIn" /></a>
+<a href="mailto:yussefnegotiumx@gmail.com"><img src="https://img.shields.io/badge/EMAIL-222222?style=for-the-badge&logo=gmail&logoColor=F9F9F6" alt="Email" /></a>
+<img src="https://img.shields.io/badge/TANGER%2C%20MAROC-333333?style=for-the-badge" alt="Tanger, Maroc" />
+<img src="https://img.shields.io/badge/OUVERT%20AUX%20OPPORTUNIT%C3%89S-555555?style=for-the-badge" alt="Ouvert aux opportunités" />
 
-**Un plus**
+</div>
+
 <br/>
-<img src="https://img.shields.io/badge/Power%20Query-217346?style=flat-square" alt="Power Query" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
 
 ---
 
-### 📊 Ce que je fais
+## Profil
 
-| Axe | Ce que je fais |
-|---|---|
-| 📈 **Analyse de données** | Nettoyage & préparation (Data Cleaning, ETL), analyse statistique |
-| 📊 **Data Visualization** | Tableaux de bord, reporting, suivi des KPI |
-| 🧭 **Aide à la décision** | Optimisation multi-objectif, analyse de sensibilité |
-| 💼 **Finance d'entreprise** | VAN, pilotage de la marge, contrôle de gestion |
+Élève ingénieur en **Ingénierie Financière** (5ᵉ année, EMSI Tanger).
+Je résous un problème précis : des données financières dispersées, difficiles à lire et à défendre devant un décideur.
+Ma méthode : des données propres, des indicateurs clairs, des résultats que l'on peut expliquer en une phrase.
 
 ---
 
-<p align="center"><sub>📬 Ouvert aux stages, collaborations et échanges autour de l'analyse de données et de l'aide à la décision.</sub></p>
+## Méthodologie
+
+```mermaid
+%%{init: {
+  "theme": "base",
+  "themeVariables": {
+    "primaryColor": "#F9F9F6",
+    "primaryBorderColor": "#111111",
+    "primaryTextColor": "#111111",
+    "lineColor": "#111111",
+    "secondaryColor": "#EDEDE8",
+    "tertiaryColor": "#F9F9F6",
+    "fontFamily": "Inter, Segoe UI, Arial, sans-serif",
+    "fontSize": "14px"
+  },
+  "flowchart": { "curve": "basis", "htmlLabels": true, "padding": 14 }
+}}%%
+flowchart LR
+    A["<b>1 · Besoin &amp; données</b><br/>cadrage, sources, KPI"]
+    B["<b>2 · Préparation</b><br/>nettoyage, ETL"]
+    C["<b>3 · Analyse</b><br/>statistiques, modélisation"]
+    D["<b>4 · Visualisation</b><br/>tableaux de bord, reporting"]
+    E["<b>5 · Livraison &amp; suivi</b><br/>décision, mesure des KPI"]
+
+    A --> B --> C --> D --> E
+    E -. "retour d'expérience" .-> A
+
+    classDef step fill:#F9F9F6,stroke:#111111,stroke-width:2px,color:#111111;
+    classDef last fill:#111111,stroke:#111111,stroke-width:2px,color:#F9F9F6;
+    class A,B,C,D step;
+    class E last;
+```
+
+---
+
+## Stack
+
+**Données & langages**
+<br/>
+<img src="https://img.shields.io/badge/SQL-111111?style=for-the-badge&logo=postgresql&logoColor=F9F9F6" alt="SQL" />
+<img src="https://img.shields.io/badge/PYTHON-111111?style=for-the-badge&logo=python&logoColor=F9F9F6" alt="Python" />
+<img src="https://img.shields.io/badge/R-111111?style=for-the-badge&logo=r&logoColor=F9F9F6" alt="R" />
+<img src="https://img.shields.io/badge/PANDAS-111111?style=for-the-badge&logo=pandas&logoColor=F9F9F6" alt="pandas" />
+<img src="https://img.shields.io/badge/NUMPY-111111?style=for-the-badge&logo=numpy&logoColor=F9F9F6" alt="NumPy" />
+<img src="https://img.shields.io/badge/SCIKIT--LEARN-111111?style=for-the-badge&logo=scikitlearn&logoColor=F9F9F6" alt="scikit-learn" />
+
+**Visualisation & BI**
+<br/>
+<img src="https://img.shields.io/badge/POWER%20BI-333333?style=for-the-badge&logo=powerbi&logoColor=F9F9F6" alt="Power BI" />
+<img src="https://img.shields.io/badge/TABLEAU-333333?style=for-the-badge&logo=tableau&logoColor=F9F9F6" alt="Tableau" />
+<img src="https://img.shields.io/badge/DAX-333333?style=for-the-badge" alt="DAX" />
+<img src="https://img.shields.io/badge/EXCEL-333333?style=for-the-badge&logo=microsoftexcel&logoColor=F9F9F6" alt="Excel" />
+<img src="https://img.shields.io/badge/PLOTLY-333333?style=for-the-badge&logo=plotly&logoColor=F9F9F6" alt="Plotly" />
+<img src="https://img.shields.io/badge/MATPLOTLIB-333333?style=for-the-badge" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/STREAMLIT-333333?style=for-the-badge&logo=streamlit&logoColor=F9F9F6" alt="Streamlit" />
+
+**Outils**
+<br/>
+<img src="https://img.shields.io/badge/GIT-555555?style=for-the-badge&logo=git&logoColor=F9F9F6" alt="Git" />
+<img src="https://img.shields.io/badge/GITHUB-555555?style=for-the-badge&logo=github&logoColor=F9F9F6" alt="GitHub" />
+<img src="https://img.shields.io/badge/POWER%20QUERY-555555?style=for-the-badge" alt="Power Query" />
+
+---
+
+## Projets
+
+| Projet | Rôle / Enfoque | Stack clé | Impact | Dépôt |
+|---|---|---|---|---|
+| **Rproject** | Statistique bayésienne appliquée | R | Comparaison de trois méthodes d'inférence : Beta-Binomial, Metropolis-Hastings, Gibbs | [Voir le dépôt](https://github.com/yussefnegotiumx-stack/Rproject) |
+
+---
+
+## Activité GitHub
+
+<div align="center">
+
+<img src="https://github-readme-stats-fast.vercel.app/api?username=yussefnegotiumx-stack&show_icons=true&hide_rank=true&border_color=DDDDD6&bg_color=F9F9F6&title_color=111111&text_color=333333&icon_color=111111" height="165" alt="Statistiques GitHub" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=yussefnegotiumx-stack&layout=compact&border_color=DDDDD6&bg_color=F9F9F6&title_color=111111&text_color=333333" height="165" alt="Langages les plus utilisés" />
+
+<img src="https://streak-stats.demolab.com/?user=yussefnegotiumx-stack&background=F9F9F6&border=DDDDD6&ring=111111&fire=111111&currStreakNum=111111&sideNums=111111&currStreakLabel=111111&sideLabels=555555&dates=777777" alt="Série de contributions" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Travaillons ensemble
+
+Stage, collaboration open source ou mission d'analyse de données : si vous avez un jeu de données et une décision à éclairer, écrivez-moi.
+
+<a href="mailto:yussefnegotiumx@gmail.com"><img src="https://img.shields.io/badge/%C3%89CRIRE%20UN%20MESSAGE-111111?style=for-the-badge&logo=gmail&logoColor=F9F9F6" alt="Écrire un message" /></a>
+<a href="https://www.linkedin.com/in/mohamed-youssef-915796250/"><img src="https://img.shields.io/badge/SE%20CONNECTER-333333?style=for-the-badge&logo=linkedin&logoColor=F9F9F6" alt="Se connecter sur LinkedIn" /></a>
+
+</div>
