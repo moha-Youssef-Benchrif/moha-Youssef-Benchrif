@@ -29,13 +29,13 @@ Ma méthode : des données propres, des indicateurs clairs, des résultats que l
 %%{init: {
   "theme": "base",
   "themeVariables": {
-    "primaryColor": "#F9F9F6",
-    "primaryBorderColor": "#111111",
-    "primaryTextColor": "#111111",
-    "lineColor": "#8C8C86",
-    "edgeLabelBackground": "#F9F9F6",
-    "secondaryColor": "#EDEDE8",
-    "tertiaryColor": "#F9F9F6",
+    "primaryColor": "#0B1F3A",
+    "primaryBorderColor": "#C9A45C",
+    "primaryTextColor": "#F3E9CF",
+    "lineColor": "#C9A45C",
+    "edgeLabelBackground": "#0B1F3A",
+    "secondaryColor": "#12304F",
+    "tertiaryColor": "#0B1F3A",
     "fontFamily": "Inter, Segoe UI, Arial, sans-serif",
     "fontSize": "14px"
   },
@@ -51,8 +51,8 @@ flowchart LR
     A --> B --> C --> D --> E
     E -.-> A
 
-    classDef step fill:#F9F9F6,stroke:#111111,stroke-width:2px,color:#111111;
-    classDef last fill:#111111,stroke:#111111,stroke-width:2px,color:#F9F9F6;
+    classDef step fill:#0B1F3A,stroke:#C9A45C,stroke-width:2px,color:#F3E9CF;
+    classDef last fill:#C9A45C,stroke:#C9A45C,stroke-width:2px,color:#0B1F3A;
     class A,B,C,D step;
     class E last;
 ```
