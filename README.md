@@ -26,21 +26,6 @@ Je construis des outils qui transforment des données financières en **décisio
 
 ---
 
-### 🚀 Projet phare — Outil d'aide à la décision budgétaire
-
-> *Optimisation multi-objectif et analyse des préférences pour le pilotage de la marge.*
-
-Application Python qui sélectionne et priorise un portefeuille de projets en arbitrant **coût, marge, risque, charge et priorité stratégique**.
-
-| Brique | Détail |
-|---|---|
-| **Optimisation** | Sélection de projets sous contrainte budgétaire, front de **Pareto**, simulation **Monte Carlo** |
-| **Architecture** | Clean Architecture (Controller → Service → Repository → Optimizer), principes SOLID |
-| **Interfaces** | Tableau de bord **Streamlit** + visualisations **Plotly**, CLI |
-| **Analyse** | Normalisation des critères, analyse de sensibilité, recommandations automatiques |
-
----
-
 ### 📂 Projets & travaux
 
 | Projet | Description | Stack |
