@@ -100,10 +100,10 @@ flowchart LR
 
 | Projet | Rôle / Enfoque | Stack clé | Impact | Dépôt |
 |---|---|---|---|---|
-| **Outil d'aide à la décision budgétaire** | Sélection optimale d'un portefeuille de projets sous contrainte budgétaire | Python · Streamlit · Plotly | Arbitrage entre marge, risque et coût : sac à dos exact, front de Pareto, simulation Monte Carlo | [Démo](https://budget-decision-system.streamlit.app/) · [Dépôt](https://github.com/yussefnegotiumx-stack/BudgetDecisionSystem) |
-| **PayMaroc · Risk Cockpit** | Analyse des risques d'une fintech en site interactif (cas fictif) | HTML · CSS · JS · SVG, Python | Un raisonnement que l'on peut manipuler, vérifier et défendre, sans dépendance à l'exécution | [Démo](https://yussefnegotiumx-stack.github.io/PAYMAROC/) · [Dépôt](https://github.com/yussefnegotiumx-stack/PAYMAROC) |
-| **Assurance Vie Maroc · Cockpit de décision** | Diagnostic sectoriel transformé en application web : indicateurs, benchmark, simulation Monte-Carlo | HTML · CSS · JS · Chart.js | Un diaporama de 10 slides devenu un outil explorable, avec hypothèses testables | [Démo](https://yussefnegotiumx-stack.github.io/site-assurance-vie-interactif/) · [Dépôt](https://github.com/yussefnegotiumx-stack/site-assurance-vie-interactif) |
-| **Rproject** | Statistique bayésienne appliquée | R | En cours : modèles Beta-Binomial, Metropolis-Hastings et échantillonneur de Gibbs | [Voir le dépôt](https://github.com/yussefnegotiumx-stack/Rproject) |
+| **Outil d'aide à la décision budgétaire** | Sélection optimale d'un portefeuille de projets sous contrainte budgétaire | Python · Streamlit · Plotly | Arbitrage entre marge, risque et coût : sac à dos exact, front de Pareto, simulation Monte Carlo | [Démo](https://budget-decision-system.streamlit.app/) · [Dépôt](https://github.com/moha-Youssef-Benchrif/BudgetDecisionSystem) |
+| **PayMaroc · Risk Cockpit** | Analyse des risques d'une fintech en site interactif (cas fictif) | HTML · CSS · JS · SVG, Python | Un raisonnement que l'on peut manipuler, vérifier et défendre, sans dépendance à l'exécution | [Démo](https://moha-youssef-benchrif.github.io/PAYMAROC/) · [Dépôt](https://github.com/moha-Youssef-Benchrif/PAYMAROC) |
+| **Assurance Vie Maroc · Cockpit de décision** | Diagnostic sectoriel transformé en application web : indicateurs, benchmark, simulation Monte-Carlo | HTML · CSS · JS · Chart.js | Un diaporama de 10 slides devenu un outil explorable, avec hypothèses testables | [Démo](https://moha-youssef-benchrif.github.io/site-assurance-vie-interactif/) · [Dépôt](https://github.com/moha-Youssef-Benchrif/site-assurance-vie-interactif) |
+| **Rproject** | Statistique bayésienne appliquée | R | En cours : modèles Beta-Binomial, Metropolis-Hastings et échantillonneur de Gibbs | [Voir le dépôt](https://github.com/moha-Youssef-Benchrif/Rproject) |
 
 ---
 
@@ -112,17 +112,17 @@ flowchart LR
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=yussefnegotiumx-stack&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=F9F9F6&text_color=C9C9C2&icon_color=F9F9F6" />
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=yussefnegotiumx-stack&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=111111&text_color=333333&icon_color=111111" height="165" alt="Statistiques GitHub" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=moha-Youssef-Benchrif&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=F9F9F6&text_color=C9C9C2&icon_color=F9F9F6" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=moha-Youssef-Benchrif&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=111111&text_color=333333&icon_color=111111" height="165" alt="Statistiques GitHub" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=yussefnegotiumx-stack&layout=compact&hide_border=true&bg_color=00000000&title_color=F9F9F6&text_color=C9C9C2" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=yussefnegotiumx-stack&layout=compact&hide_border=true&bg_color=00000000&title_color=111111&text_color=333333" height="165" alt="Langages les plus utilisés" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=moha-Youssef-Benchrif&layout=compact&hide_border=true&bg_color=00000000&title_color=F9F9F6&text_color=C9C9C2" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=moha-Youssef-Benchrif&layout=compact&hide_border=true&bg_color=00000000&title_color=111111&text_color=333333" height="165" alt="Langages les plus utilisés" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=yussefnegotiumx-stack&background=00000000&hide_border=true&ring=F9F9F6&fire=F9F9F6&currStreakNum=F9F9F6&sideNums=F9F9F6&currStreakLabel=F9F9F6&sideLabels=C9C9C2&dates=9A9A94" />
-  <img src="https://streak-stats.demolab.com/?user=yussefnegotiumx-stack&background=00000000&hide_border=true&ring=111111&fire=111111&currStreakNum=111111&sideNums=111111&currStreakLabel=111111&sideLabels=555555&dates=777777" alt="Série de contributions" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=moha-Youssef-Benchrif&background=00000000&hide_border=true&ring=F9F9F6&fire=F9F9F6&currStreakNum=F9F9F6&sideNums=F9F9F6&currStreakLabel=F9F9F6&sideLabels=C9C9C2&dates=9A9A94" />
+  <img src="https://streak-stats.demolab.com/?user=moha-Youssef-Benchrif&background=00000000&hide_border=true&ring=111111&fire=111111&currStreakNum=111111&sideNums=111111&currStreakLabel=111111&sideLabels=555555&dates=777777" alt="Série de contributions" />
 </picture>
 
 </div>
