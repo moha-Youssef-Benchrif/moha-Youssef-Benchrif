@@ -13,6 +13,14 @@
 
 <br/>
 
+<div align="center">
+
+<img src="./assets/terminal-contributions.svg" width="100%" alt="Terminal : carte des contributions GitHub sur les 12 derniers mois" />
+
+<img src="./assets/terminal-whoami.svg" width="100%" alt="Terminal whoami : portrait ASCII, séries de contributions et activité mensuelle" />
+
+</div>
+
 ---
 
 ## Profil
