@@ -61,7 +61,7 @@
 <text x="470" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#6f87a3" text-anchor="start" font-weight="400" >sur les 12 derniers mois</text>
 <rect x="672" y="138" width="204" height="66" rx="9" fill="#0d2036" stroke="#1b3350"/>
 <text x="686" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#6f87a3" text-anchor="start" font-weight="400" >$ jours actifs</text>
-<text x="686" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="26" font-weight="700" fill="#C9A45C">9<tspan font-size="12" font-weight="400" fill="#6f87a3"> / 370</tspan></text>
+<text x="686" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="26" font-weight="700" fill="#C9A45C">9<tspan font-size="12" font-weight="400" fill="#6f87a3"> / 371</tspan></text>
 <text x="686" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#6f87a3" text-anchor="start" font-weight="400" >2 % de la période</text>
 <rect x="456" y="216" width="204" height="66" rx="9" fill="#0d2036" stroke="#1b3350"/>
 <text x="470" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#6f87a3" text-anchor="start" font-weight="400" >$ meilleur jour</text>
