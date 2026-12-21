@@ -1,9 +1,9 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/MohamedYoussef-finance-banner-mobile-light.svg?v=3" />
-    <source media="(max-width: 600px)" srcset="./assets/MohamedYoussef-finance-banner-mobile.svg?v=3" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/MohamedYoussef-finance-banner-light.svg?v=3" />
-    <img src="./assets/MohamedYoussef-finance-banner.svg?v=3" width="100%" alt="Mohamed Youssef Benchrif — Ingénierie Financière, Data et Décision. Des données financières aux décisions défendables." />
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/MohamedYoussef-finance-banner-mobile-light.svg?v=4" />
+    <source media="(max-width: 600px)" srcset="./assets/MohamedYoussef-finance-banner-mobile.svg?v=4" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/MohamedYoussef-finance-banner-light.svg?v=4" />
+    <img src="./assets/MohamedYoussef-finance-banner.svg?v=4" width="100%" alt="Mohamed Youssef Benchrif — Ingénierie Financière, Data et Décision. Des données financières aux décisions défendables." />
   </picture>
 </p>
 
