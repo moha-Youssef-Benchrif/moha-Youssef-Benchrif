@@ -38,37 +38,14 @@ Ma méthode : des données propres, des indicateurs clairs, des résultats que l
 
 ## Méthodologie
 
-```mermaid
-%%{init: {
-  "theme": "base",
-  "themeVariables": {
-    "primaryColor": "#0B1F3A",
-    "primaryBorderColor": "#C9A45C",
-    "primaryTextColor": "#F3E9CF",
-    "lineColor": "#C9A45C",
-    "edgeLabelBackground": "#0B1F3A",
-    "secondaryColor": "#12304F",
-    "tertiaryColor": "#0B1F3A",
-    "fontFamily": "Inter, Segoe UI, Arial, sans-serif",
-    "fontSize": "14px"
-  },
-  "flowchart": { "curve": "linear", "htmlLabels": true, "padding": 8, "nodeSpacing": 24, "rankSpacing": 28 }
-}}%%
-flowchart LR
-    A["<b>1 · Besoin</b><br/>cadrage, KPI"]
-    B["<b>2 · Données</b><br/>nettoyage, ETL"]
-    C["<b>3 · Analyse</b><br/>stats, modèles"]
-    D["<b>4 · Visuel</b><br/>dashboards"]
-    E["<b>5 · Décision</b><br/>suivi des KPI"]
-
-    A --> B --> C --> D --> E
-    E -.-> A
-
-    classDef step fill:#0B1F3A,stroke:#C9A45C,stroke-width:2px,color:#F3E9CF;
-    classDef last fill:#C9A45C,stroke:#C9A45C,stroke-width:2px,color:#0B1F3A;
-    class A,B,C,D step;
-    class E last;
-```
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/methodologie-mobile-light.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/methodologie-mobile.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/methodologie-light.svg" />
+    <img src="./assets/methodologie.svg" width="100%" alt="Méthodologie en cinq étapes : 1. Besoin (cadrage, KPI) ; 2. Données (nettoyage, ETL) ; 3. Analyse (stats, modèles) ; 4. Visuel (dashboards) ; 5. Décision (suivi des KPI), puis retour au besoin." />
+  </picture>
+</p>
 
 ---
 
