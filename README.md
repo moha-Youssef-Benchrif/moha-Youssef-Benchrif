@@ -1,123 +1,158 @@
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/MohamedYoussef-finance-banner-mobile-light.svg?v=4" />
-    <source media="(max-width: 600px)" srcset="./assets/MohamedYoussef-finance-banner-mobile.svg?v=4" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/MohamedYoussef-finance-banner-light.svg?v=4" />
-    <img src="./assets/MohamedYoussef-finance-banner.svg?v=4" width="100%" alt="Mohamed Youssef Benchrif — Ingénierie Financière, Data et Décision. Des données financières aux décisions défendables." />
-  </picture>
+<picture>
+  <source media="(max-width: 1011px)" srcset="assets/banner-narrow.svg">
+  <img src="assets/banner.svg" alt="Mohamed Youssef Benchrif, Financial Engineering student. Quantitative Finance, Data Science, Software Engineering.">
+</picture>
 </p>
 
-<div align="center">
+<p align="right"><a href="README.fr.md">Version française</a></p>
 
-<a href="https://www.linkedin.com/in/mohamed-youssef-915796250/"><img src="https://img.shields.io/badge/LINKEDIN-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=C9A45C" alt="LinkedIn" /></a>
-<a href="mailto:yussefnegotiumx@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B1F3A?style=for-the-badge&logo=gmail&logoColor=C9A45C" alt="Email" /></a>
-<img src="https://img.shields.io/badge/TANGER%2C%20MAROC-12304F?style=for-the-badge" alt="Tanger, Maroc" />
-<img src="https://img.shields.io/badge/OUVERT%20AUX%20OPPORTUNIT%C3%89S-C9A45C?style=for-the-badge" alt="Ouvert aux opportunités" />
+<p>I am a <strong>Financial Engineering</strong> student (5th year, EMSI Tanger). I work on one precise problem: scattered financial data that is hard to read and hard to defend in front of a decision-maker. My method: clean data, clear indicators, results you can explain in one sentence.</p>
 
-</div>
+<p>Tangier, Morocco · Open to opportunities</p>
 
-<br/>
+<a href="https://www.linkedin.com/in/mohamed-youssef-915796250/"><img src="assets/link-linkedin.svg" height="40" alt="LinkedIn"></a>
+<a href="mailto:yussefnegotiumx@gmail.com"><img src="assets/link-email.svg" height="40" alt="Email"></a>
 
-<div align="center">
-
-<img src="./assets/terminal-contributions.svg?v=2" width="100%" alt="Terminal : carte des contributions GitHub sur les 12 derniers mois" />
-
-<img src="./assets/terminal-whoami.svg?v=2" width="100%" alt="Terminal whoami : portrait ASCII, séries de contributions et activité mensuelle" />
-
-</div>
-
----
-
-## Profil
-
-Élève ingénieur en **Ingénierie Financière** (5ᵉ année, EMSI Tanger).
-Je résous un problème précis : des données financières dispersées, difficiles à lire et à défendre devant un décideur.
-Ma méthode : des données propres, des indicateurs clairs, des résultats que l'on peut expliquer en une phrase.
-
----
-
-## Méthodologie
+## whoami
 
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/methodologie-mobile-light.svg" />
-    <source media="(max-width: 600px)" srcset="./assets/methodologie-mobile.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/methodologie-light.svg" />
-    <img src="./assets/methodologie.svg" width="100%" alt="Méthodologie en cinq étapes : 1. Besoin (cadrage, KPI) ; 2. Données (nettoyage, ETL) ; 3. Analyse (stats, modèles) ; 4. Visuel (dashboards) ; 5. Décision (suivi des KPI), puis retour au besoin." />
-  </picture>
+<picture>
+  <source media="(max-width: 1011px)" srcset="assets/identity-narrow.svg">
+  <img src="assets/identity.svg" alt="Terminal whoami: ASCII portrait, education, location, interests and current status.">
+</picture>
 </p>
 
----
+## Featured projects
 
-## Stack
-
-**Données & langages**
-<br/>
-<img src="https://img.shields.io/badge/SQL-0B1F3A?style=for-the-badge&logo=postgresql&logoColor=C9A45C" alt="SQL" />
-<img src="https://img.shields.io/badge/PYTHON-0B1F3A?style=for-the-badge&logo=python&logoColor=C9A45C" alt="Python" />
-<img src="https://img.shields.io/badge/R-0B1F3A?style=for-the-badge&logo=r&logoColor=C9A45C" alt="R" />
-<img src="https://img.shields.io/badge/PANDAS-0B1F3A?style=for-the-badge&logo=pandas&logoColor=C9A45C" alt="pandas" />
-<img src="https://img.shields.io/badge/NUMPY-0B1F3A?style=for-the-badge&logo=numpy&logoColor=C9A45C" alt="NumPy" />
-<img src="https://img.shields.io/badge/SCIKIT--LEARN-0B1F3A?style=for-the-badge&logo=scikitlearn&logoColor=C9A45C" alt="scikit-learn" />
-
-**Visualisation & BI**
-<br/>
-<img src="https://img.shields.io/badge/POWER%20BI-12304F?style=for-the-badge&logo=powerbi&logoColor=C9A45C" alt="Power BI" />
-<img src="https://img.shields.io/badge/TABLEAU-12304F?style=for-the-badge&logo=tableau&logoColor=C9A45C" alt="Tableau" />
-<img src="https://img.shields.io/badge/DAX-12304F?style=for-the-badge" alt="DAX" />
-<img src="https://img.shields.io/badge/EXCEL-12304F?style=for-the-badge&logo=microsoftexcel&logoColor=C9A45C" alt="Excel" />
-<img src="https://img.shields.io/badge/PLOTLY-12304F?style=for-the-badge&logo=plotly&logoColor=C9A45C" alt="Plotly" />
-<img src="https://img.shields.io/badge/MATPLOTLIB-12304F?style=for-the-badge" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/STREAMLIT-12304F?style=for-the-badge&logo=streamlit&logoColor=C9A45C" alt="Streamlit" />
-
-**Outils**
-<br/>
-<img src="https://img.shields.io/badge/GIT-1B3F63?style=for-the-badge&logo=git&logoColor=C9A45C" alt="Git" />
-<img src="https://img.shields.io/badge/GITHUB-1B3F63?style=for-the-badge&logo=github&logoColor=C9A45C" alt="GitHub" />
-<img src="https://img.shields.io/badge/POWER%20QUERY-1B3F63?style=for-the-badge" alt="Power Query" />
-
----
-
-## Projets
-
-| Projet | Rôle / Enfoque | Stack clé | Impact | Dépôt |
-|---|---|---|---|---|
-| **Outil d'aide à la décision budgétaire** | Sélection optimale d'un portefeuille de projets sous contrainte budgétaire | Python · Streamlit · Plotly | Arbitrage entre marge, risque et coût : sac à dos exact, front de Pareto, simulation Monte Carlo | [Démo](https://budget-decision-system.streamlit.app/) · [Dépôt](https://github.com/moha-Youssef-Benchrif/BudgetDecisionSystem) |
-| **PayMaroc · Risk Cockpit** | Analyse des risques d'une fintech en site interactif (cas fictif) | HTML · CSS · JS · SVG, Python | Un raisonnement que l'on peut manipuler, vérifier et défendre, sans dépendance à l'exécution | [Démo](https://moha-youssef-benchrif.github.io/PAYMAROC/) · [Dépôt](https://github.com/moha-Youssef-Benchrif/PAYMAROC) |
-| **Assurance Vie Maroc · Cockpit de décision** | Diagnostic sectoriel transformé en application web : indicateurs, benchmark, simulation Monte-Carlo | HTML · CSS · JS · Chart.js | Un diaporama de 10 slides devenu un outil explorable, avec hypothèses testables | [Démo](https://moha-youssef-benchrif.github.io/site-assurance-vie-interactif/) · [Dépôt](https://github.com/moha-Youssef-Benchrif/site-assurance-vie-interactif) |
-| **Rproject** | Statistique bayésienne appliquée | R | En cours : modèles Beta-Binomial, Metropolis-Hastings et échantillonneur de Gibbs | [Voir le dépôt](https://github.com/moha-Youssef-Benchrif/Rproject) |
-
----
-
-## Activité GitHub
-
-<div align="center">
-
+<p align="center">
+<a href="https://budget-decision-system.streamlit.app/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=moha-Youssef-Benchrif&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=F9F9F6&text_color=C9C9C2&icon_color=F9F9F6" />
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=moha-Youssef-Benchrif&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=111111&text_color=333333&icon_color=111111" height="165" alt="Statistiques GitHub" />
+  <source media="(max-width: 1011px)" srcset="assets/project-budget-narrow.svg">
+  <img src="assets/project-budget.svg" alt="Budget Decision System — Which projects should a limited budget fund? Exact sparse knapsack, a greedy baseline and a Pareto frontier over margin, risk and cost, with a Monte Carlo search.">
 </picture>
+</a>
+</p>
+<p align="right"><a href="https://budget-decision-system.streamlit.app/">Live demo</a> · <a href="https://github.com/moha-Youssef-Benchrif/BudgetDecisionSystem">Repository</a></p>
+
+<p align="center">
+<a href="https://github.com/moha-Youssef-Benchrif/projet9-retour-moyenne">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=moha-Youssef-Benchrif&layout=compact&hide_border=true&bg_color=00000000&title_color=F9F9F6&text_color=C9C9C2" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=moha-Youssef-Benchrif&layout=compact&hide_border=true&bg_color=00000000&title_color=111111&text_color=333333" height="165" alt="Langages les plus utilisés" />
+  <source media="(max-width: 1011px)" srcset="assets/project-mean-reversion-narrow.svg">
+  <img src="assets/project-mean-reversion.svg" alt="Mean-Reversion Trading Study — Does a mean-reversion rule survive costs and out-of-sample testing? Backtest on five US ETFs with a chronological split, walk-forward, block bootstrap and random-entry benchmarks.">
 </picture>
+</a>
+</p>
+<p align="right"><a href="https://github.com/moha-Youssef-Benchrif/projet9-retour-moyenne">Repository</a></p>
 
+<p align="center">
+<a href="https://github.com/moha-Youssef-Benchrif/tanger-auto-parts-fx-treasury">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=moha-Youssef-Benchrif&background=00000000&hide_border=true&ring=F9F9F6&fire=F9F9F6&currStreakNum=F9F9F6&sideNums=F9F9F6&currStreakLabel=F9F9F6&sideLabels=C9C9C2&dates=9A9A94" />
-  <img src="https://streak-stats.demolab.com/?user=moha-Youssef-Benchrif&background=00000000&hide_border=true&ring=111111&fire=111111&currStreakNum=111111&sideNums=111111&currStreakLabel=111111&sideLabels=555555&dates=777777" alt="Série de contributions" />
+  <source media="(max-width: 1011px)" srcset="assets/project-fx-treasury-narrow.svg">
+  <img src="assets/project-fx-treasury.svg" alt="FX Treasury &amp; Hedging — How should an importer finance and hedge a USD payment? Forward pricing, strategy comparison, Monte Carlo VaR and Expected Shortfall, scenarios and explainable decision rules.">
 </picture>
+</a>
+</p>
+<p align="right"><a href="https://github.com/moha-Youssef-Benchrif/tanger-auto-parts-fx-treasury">Repository</a></p>
 
-</div>
+<p align="center">
+<a href="https://moha-youssef-benchrif.github.io/PAYMAROC/">
+<picture>
+  <source media="(max-width: 1011px)" srcset="assets/project-paymaroc-narrow.svg">
+  <img src="assets/project-paymaroc.svg" alt="PayMaroc Risk Cockpit — How should a fast-growing fintech (fictitious case) control its risks? Interactive site: 11 risks, likelihood-impact map, COSO 2013 gaps, RACI and recommendations, all built from one data file.">
+</picture>
+</a>
+</p>
+<p align="right"><a href="https://moha-youssef-benchrif.github.io/PAYMAROC/">Live demo</a> · <a href="https://github.com/moha-Youssef-Benchrif/PAYMAROC">Repository</a></p>
 
----
+### More projects
 
-<div align="center">
+| Project | What it is |
+|---|---|
+| [PMBOK-Investment-Control-System](https://github.com/moha-Youssef-Benchrif/PMBOK-Investment-Control-System) | Investment project control: CP-SAT resource levelling, earned value, Monte Carlo (Dash, Excel) |
+| [site-projet5](https://github.com/moha-Youssef-Benchrif/site-projet5) | Financing an industrial photovoltaic plant: cash flows, NPV, IRR, DSCR (coursework) |
+| [site-assurance-vie-interactif](https://github.com/moha-Youssef-Benchrif/site-assurance-vie-interactif) · [Live demo](https://moha-youssef-benchrif.github.io/site-assurance-vie-interactif/) | Life insurance decision cockpit: indicators, benchmark, Monte Carlo simulator |
+| [XAU-USD-APP](https://github.com/moha-Youssef-Benchrif/XAU-USD-APP) | Single-page gold (XAU/USD) dashboard: event calendar, risk rules, trade journal |
+| [Rproject](https://github.com/moha-Youssef-Benchrif/Rproject) | Bayesian statistics in R: Beta-Binomial, Metropolis-Hastings, Gibbs (in progress, code not yet published) |
 
-### Travaillons ensemble
+## Activity
 
-Stage, collaboration open source ou mission d'analyse de données : si vous avez un jeu de données et une décision à éclairer, écrivez-moi.
+<p align="center">
+<picture>
+  <source media="(max-width: 1011px)" srcset="assets/contributions-narrow.svg">
+  <img src="assets/contributions.svg" alt="Contribution calendar of the last 12 months. Figures are listed below as text.">
+</picture>
+</p>
 
-<a href="mailto:yussefnegotiumx@gmail.com"><img src="https://img.shields.io/badge/%C3%89CRIRE%20UN%20MESSAGE-0B1F3A?style=for-the-badge&logo=gmail&logoColor=C9A45C" alt="Écrire un message" /></a>
-<a href="https://www.linkedin.com/in/mohamed-youssef-915796250/"><img src="https://img.shields.io/badge/SE%20CONNECTER-12304F?style=for-the-badge&logo=linkedin&logoColor=C9A45C" alt="Se connecter sur LinkedIn" /></a>
+<p align="center">
+<picture>
+  <source media="(max-width: 1011px)" srcset="assets/dashboard-narrow.svg">
+  <img src="assets/dashboard.svg" alt="Six indicators: last 30 days, longest streak, last 12 months, active days, best day, average per active day.">
+</picture>
+</p>
 
-</div>
+<p align="center">
+<picture>
+  <source media="(max-width: 1011px)" srcset="assets/monthly-narrow.svg">
+  <img src="assets/monthly.svg" alt="Bar chart of monthly contributions over 12 months, with the best month and the average.">
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(max-width: 1011px)" srcset="assets/streak-narrow.svg">
+  <img src="assets/streak.svg" alt="Total contributions, current streak and longest streak.">
+</picture>
+</p>
+
+<!-- data:start -->
+<details>
+<summary>Activity figures as text</summary>
+
+| | as of 24 Dec 2026 |
+|---|---|
+| Last 12 months | 148 (1 Jan – 24 Dec 2026) — 132 commits, 3 pull requests, 13 new repositories |
+| Last 30 days | 113 (+106 vs previous 30 days) |
+| Active days | 24 of 358 days |
+| Best day | 30 (3 Dec 2026) |
+| Current streak | 0 |
+| Longest streak | 4 (8 Dec – 11 Dec 2026) |
+| Total contributions | 149 (since 1 Oct 2025) |
+| Code by language | Python 64.1 %, HTML 19.7 %, JavaScript 13.7 %, CSS 2.5 %, Other 0.1 % |
+
+</details>
+<!-- data:end -->
+
+## Statistics and languages
+
+<p align="center">
+<picture>
+  <source media="(max-width: 1011px)" srcset="assets/stats-narrow.svg">
+  <img src="assets/stats.svg" alt="Public GitHub statistics and share of source code by language.">
+</picture>
+</p>
+
+## Tech stack
+
+<p align="center">
+<picture>
+  <source media="(max-width: 1011px)" srcset="assets/stack-narrow.svg">
+  <img src="assets/stack.svg" alt="Technologies grouped by domain.">
+</picture>
+</p>
+
+## Method
+
+<p align="center">
+<picture>
+  <source media="(max-width: 1011px)" srcset="assets/methodology-narrow.svg">
+  <img src="assets/methodology.svg" alt="Method in five steps: need, data, analysis, visualisation, decision.">
+</picture>
+</p>
+
+## Let's work together
+
+<p>Internship, open-source collaboration or data analysis project: if you have a dataset and a decision to inform, write to me.</p>
+
+<a href="https://www.linkedin.com/in/mohamed-youssef-915796250/"><img src="assets/link-linkedin.svg" height="40" alt="LinkedIn"></a>
+<a href="mailto:yussefnegotiumx@gmail.com"><img src="assets/link-email.svg" height="40" alt="Email"></a>

@@ -1,0 +1,54 @@
+name: Update profile
+
+# Recalcule les chiffres du profil et régénère les SVG : chaque jour, à la demande,
+# et quand le code du générateur change. Rien n'est commité si les chiffres sont inchangés.
+on:
+  schedule:
+    - cron: "17 3 * * *"   # 03:17 UTC, hors des heures pleines chargées
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "tests/**"
+      - "assets/ascii-avatar.txt"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write        # uniquement pour pousser les fichiers régénérés
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Tests
+        run: python -m unittest discover -s tests
+
+      - name: Collect data and render
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/main.py
+
+      - name: Commit when figures changed
+        run: |
+          git add assets README.md README.fr.md
+          if git diff --cached --quiet; then
+            echo "Nothing to publish."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile figures"
+          git pull --rebase
+          git push

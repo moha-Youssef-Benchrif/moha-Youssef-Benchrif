@@ -1,0 +1,3 @@
+# Aucune dépendance à installer : bibliothèque standard de Python 3.11 ou plus.
+# Seul scripts/make_ascii_avatar.py (portrait, lancé à la main) demande Pillow :
+#   pip install pillow
