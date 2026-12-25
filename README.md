@@ -109,16 +109,16 @@
 <details>
 <summary>Activity figures as text</summary>
 
-| | as of 24 Dec 2026 |
+| | as of 25 Dec 2026 |
 |---|---|
-| Last 12 months | 149 (1 Jan – 24 Dec 2026) — 133 commits, 3 pull requests, 13 new repositories |
-| Last 30 days | 114 (+107 vs previous 30 days) |
-| Active days | 25 of 358 days |
+| Last 12 months | 150 (1 Jan – 25 Dec 2026) — 134 commits, 3 pull requests, 13 new repositories |
+| Last 30 days | 115 (+108 vs previous 30 days) |
+| Active days | 25 of 359 days |
 | Best day | 30 (3 Dec 2026) |
 | Current streak | 1 |
 | Longest streak | 4 (8 Dec – 11 Dec 2026) |
-| Total contributions | 150 (since 1 Oct 2025) |
-| Code by language | Python 64.1 %, HTML 19.7 %, JavaScript 13.7 %, CSS 2.5 %, Other 0.1 % |
+| Total contributions | 151 (since 1 Oct 2025) |
+| Code by language | Python 64.2 %, HTML 19.6 %, JavaScript 13.6 %, CSS 2.4 %, Other 0.1 % |
 
 </details>
 <!-- data:end -->
