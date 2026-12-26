@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "days": {
   "2025-10-01": 1,
   "2026-07-07": 3,
@@ -37,7 +37,7 @@
  },
  "profile": {
   "stars": 4,
-  "followers": 21,
+  "followers": 20,
   "public_repos": 13,
   "contributed_to": 0,
   "pull_requests": 3,
@@ -56,8 +56,8 @@
   "CSS": 5,
   "HTML": 4,
   "JavaScript": 4,
-  "Jupyter Notebook": 1,
-  "Dockerfile": 1
+  "Dockerfile": 1,
+  "Jupyter Notebook": 1
  },
- "fingerprint": "e25c3b1aa6c1323f18660794f03a1044b38c1fefbd2464ecfbf53aee83737624"
+ "fingerprint": "e1125fd200936b82346c491ffefe31528234a667364d9ed260e04797a346ecbe"
 }

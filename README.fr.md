@@ -109,13 +109,13 @@
 <details>
 <summary>Chiffres d'activité en texte</summary>
 
-| | au 25 déc. 2026 |
+| | au 26 déc. 2026 |
 |---|---|
-| 12 derniers mois | 150 (1er janv. – 25 déc. 2026) — 134 commits, 3 pull requests, 13 nouveaux dépôts |
+| 12 derniers mois | 150 (1er janv. – 26 déc. 2026) — 134 commits, 3 pull requests, 13 nouveaux dépôts |
 | 30 derniers jours | 115 (+108 vs 30 j. avant) |
-| Jours actifs | 25 sur 359 jours |
+| Jours actifs | 25 sur 360 jours |
 | Meilleure journée | 30 (3 déc. 2026) |
-| Série actuelle | 1 |
+| Série actuelle | 0 |
 | Plus longue série | 4 (8 déc. – 11 déc. 2026) |
 | Contributions totales | 151 (depuis le 1er oct. 2025) |
 | Code par langage | Python 64,2 %, HTML 19,6 %, JavaScript 13,6 %, CSS 2,4 %, Autres 0,1 % |
