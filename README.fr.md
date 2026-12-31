@@ -109,11 +109,11 @@
 <details>
 <summary>Chiffres d'activité en texte</summary>
 
-| | au 26 déc. 2026 |
+| | au 31 déc. 2026 |
 |---|---|
-| 12 derniers mois | 150 (1er janv. – 26 déc. 2026) — 134 commits, 3 pull requests, 13 nouveaux dépôts |
+| 12 derniers mois | 150 (1er janv. – 31 déc. 2026) — 134 commits, 3 pull requests, 13 nouveaux dépôts |
 | 30 derniers jours | 115 (+108 vs 30 j. avant) |
-| Jours actifs | 25 sur 360 jours |
+| Jours actifs | 25 sur 365 jours |
 | Meilleure journée | 30 (3 déc. 2026) |
 | Série actuelle | 0 |
 | Plus longue série | 4 (8 déc. – 11 déc. 2026) |

@@ -109,11 +109,11 @@
 <details>
 <summary>Activity figures as text</summary>
 
-| | as of 26 Dec 2026 |
+| | as of 31 Dec 2026 |
 |---|---|
-| Last 12 months | 150 (1 Jan – 26 Dec 2026) — 134 commits, 3 pull requests, 13 new repositories |
+| Last 12 months | 150 (1 Jan – 31 Dec 2026) — 134 commits, 3 pull requests, 13 new repositories |
 | Last 30 days | 115 (+108 vs previous 30 days) |
-| Active days | 25 of 360 days |
+| Active days | 25 of 365 days |
 | Best day | 30 (3 Dec 2026) |
 | Current streak | 0 |
 | Longest streak | 4 (8 Dec – 11 Dec 2026) |
